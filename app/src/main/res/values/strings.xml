@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">المسبحة العائمة</string>
+    <string name="app_subtitle">مسبحة إلكترونية ذهبية عائمة</string>
+
+    <string name="start_floating">تفعيل المسبحة العائمة</string>
+    <string name="stop_floating">إيقاف المسبحة العائمة</string>
+    <string name="floating_active">المسبحة العائمة تعمل الآن</string>
+    <string name="floating_hint">انقر للتسبيح • اسحب للتحريك • اضغط مطولاً للتكبير/التصغير</string>
+
+    <string name="today_label">اليوم</string>
+    <string name="total_label">الإجمالي</string>
+    <string name="round_label">الدورة</string>
+    <string name="target_label">الهدف</string>
+    <string name="unlimited_symbol">∞</string>
+
+    <string name="azkar_title">الأذكار</string>
+    <string name="stats_title">الإحصائيات</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="reset_title">تصفير</string>
+    <string name="reset_confirm_title">تصفير العداد</string>
+    <string name="reset_confirm_message">هل تريد تصفير عداد الذكر الحالي؟ (لن تتأثر إحصائيات اليوم أو الإجمالي)</string>
+    <string name="confirm">نعم</string>
+    <string name="cancel">إلغاء</string>
+
+    <string name="overlay_permission_title">إذن الظهور فوق التطبيقات</string>
+    <string name="overlay_permission_message">لكي تطفو المسبحة وزر العداد فوق التطبيقات الأخرى، يرجى تفعيل خيار «الظهور فوق التطبيقات الأخرى» لتطبيق المسبحة العائمة.</string>
+    <string name="open_settings">فتح الإعدادات</string>
+
+    <string name="notification_channel_name">خدمة المسبحة العائمة</string>
+    <string name="notification_channel_desc">تُبقي المسبحة العائمة ظاهرة فوق التطبيقات الأخرى</string>
+    <string name="notification_title">المسبحة العائمة مفعّلة</string>
+    <string name="notification_open">فتح</string>
+    <string name="notification_stop">إيقاف</string>
+
+    <string name="add_dhikr">إضافة ذكر مخصص</string>
+    <string name="dhikr_text_hint">اكتب الذكر هنا…</string>
+    <string name="dhikr_target_hint">الهدف (مثلاً 33 أو 100، و0 لمفتوح)</string>
+    <string name="save">حفظ</string>
+    <string name="delete">حذف</string>
+    <string name="empty_dhikr_error">يرجى كتابة نص الذكر</string>
+
+    <string name="settings_theme">لون المسبحة</string>
+    <string name="theme_gold">ذهبي فاخر</string>
+    <string name="theme_emerald">زمردي</string>
+    <string name="theme_royal">بنفسجي ملكي</string>
+    <string name="theme_silver">فضي ليلي</string>
+
+    <string name="settings_shape">شكل العداد</string>
+    <string name="shape_classic">كلاسيكي</string>
+    <string name="shape_circle">دائري</string>
+    <string name="shape_capsule">كبسولة</string>
+    <string name="shape_squircle">مربع ناعم</string>
+
+    <string name="settings_size">حجم المسبحة العائمة</string>
+    <string name="size_small">صغير</string>
+    <string name="size_medium">متوسط</string>
+    <string name="size_large">كبير</string>
+
+    <string name="settings_opacity">شفافية العائم</string>
+    <string name="settings_mode">الوضع عند التشغيل</string>
+    <string name="mode_device">مسبحة كاملة</string>
+    <string name="mode_bubble">زر دائري عائم</string>
+
+    <string name="settings_vibration">الاهتزاز عند التسبيح</string>
+    <string name="settings_sound">صوت النقر الخفيف</string>
+    <string name="settings_auto_next">الانتقال التلقائي للذكر التالي بعد اكتمال الهدف</string>
+    <string name="settings_hide_app_on_float">تصغير التطبيق تلقائياً عند تشغيل العائم</string>
+    <string name="settings_count_on_tap_hint">ملاحظة: في الوضع العائم يمكنك السحب من أي مكان لتحريك المسبحة، والضغط للتسبيح.</string>
+
+    <string name="stats_today">تسبيحات اليوم</string>
+    <string name="stats_all_time">الإجمالي الكلي</string>
+    <string name="stats_per_dhikr">تفصيل حسب الذكر</string>
+    <string name="stats_reset_all">تصفير الإحصائيات</string>
+    <string name="stats_reset_confirm">هل أنت متأكد من تصفير جميع الإحصائيات اليومية والكلية؟</string>
+
+    <string name="btn_reset_short">تصفير</string>
+    <string name="btn_count_short">سبّح</string>
+    <string name="btn_mode_short">تصغير</string>
+</resources>

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/overlayCardShell"
+    android:layout_width="184dp"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:layoutDirection="rtl"
+    android:orientation="vertical"
+    android:paddingHorizontal="12dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="14dp">
+
+    <!-- Top Drag & Control Strip -->
+    <LinearLayout
+        android:id="@+id/overlayHeader"
+        android:layout_width="match_parent"
+        android:layout_height="28dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/btnOverlayClose"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:padding="4dp"
+            android:src="@drawable/ic_close"
+            app:tint="@color/danger" />
+
+        <ImageView
+            android:id="@+id/btnOverlayReset"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginStart="4dp"
+            android:padding="4dp"
+            android:src="@drawable/ic_reset"
+            app:tint="@color/text_secondary" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="4dp"
+            android:layout_marginHorizontal="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_handle_bar" />
+
+        <ImageView
+            android:id="@+id/btnOverlayMinimize"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:padding="4dp"
+            android:src="@drawable/ic_minimize"
+            app:tint="@color/gold_bright" />
+    </LinearLayout>
+
+    <!-- Dhikr Text (tap to cycle next dhikr) -->
+    <TextView
+        android:id="@+id/tvOverlayDhikr"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="1"
+        android:paddingHorizontal="4dp"
+        android:text="سبحان الله"
+        android:textColor="@color/text_primary"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <!-- Mini LCD Panel -->
+    <LinearLayout
+        android:id="@+id/overlayLcdPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="8dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="7dp">
+
+        <TextView
+            android:id="@+id/tvOverlayCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:includeFontPadding="false"
+            android:letterSpacing="0.06"
+            android:text="0000"
+            android:textColor="@color/lcd_digit_gold"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvOverlayMeta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:fontFamily="monospace"
+            android:text="0 / 33"
+            android:textColor="@color/text_secondary"
+            android:textSize="10sp" />
+
+        <ProgressBar
+            android:id="@+id/overlayProgress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:layout_marginTop="5dp"
+            android:max="33"
+            android:progress="0"
+            android:progressDrawable="@drawable/progress_horizontal_gold" />
+    </LinearLayout>
+
+    <!-- Tactile Round Floating Counter Button -->
+    <FrameLayout
+        android:id="@+id/btnOverlayCountRing"
+        android:layout_width="76dp"
+        android:layout_height="76dp"
+        android:layout_marginTop="10dp">
+
+        <View
+            android:id="@+id/btnOverlayCountCore"
+            android:layout_width="62dp"
+            android:layout_height="62dp"
+            android:layout_gravity="center" />
+
+        <TextView
+            android:id="@+id/tvOverlayTapLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="@string/btn_count_short"
+            android:textColor="@color/text_on_accent"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+</LinearLayout>
